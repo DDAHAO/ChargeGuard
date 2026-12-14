@@ -2,6 +2,8 @@
 
 > 给不常玩手机的长辈用的低电量语音守护。装一次、设一次，之后电量低了它会用普通话提醒「记得充电」。
 
+**下载**：[`ChargeGuard-1.0.0.apk`](dist/ChargeGuard-1.0.0.apk)（1.3 MB，Android 8.0+，debug 签名，说明见[安装](#安装)）
+
 ![Platform](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF?logo=kotlin&logoColor=white)
 ![Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
@@ -107,7 +109,13 @@ T30 / T10 用 `setExactAndAllowWhileIdle`，T5 用 `setAlarmClock`（系统状�
 
 ## 安装
 
-仓库目前**还没有正式签名的安装包**：`release` 构建沿用 debug keystore，只用于体积与静态检查（P10-b 才做正式签名 + 真机 smoke）。想先试可以自行构建：
+直接下载：[`dist/ChargeGuard-1.0.0.apk`](dist/ChargeGuard-1.0.0.apk) —— 1,325,423 B，SHA-256 `fed7f0923ab7ec96dddcdb8771d41df8650902c3bdc1f4d713b796faa7860ffe`，校验文件见 [`dist/SHA256SUMS.txt`](dist/SHA256SUMS.txt)。传到手机点开安装即可。
+
+> **签名说明**：这是 `assembleRelease`（R8 + 资源压缩）的产物，但沿用 **debug keystore** 签名，适合自用和尝鲜，不要当正式发行版分发。正式签名（P10-b）会在密钥与密码落定后重新出包并覆盖这个入口。
+>
+> 该包与真机验收用的安装包逐字节一致（SHA-256 相同），已在 测试机（Android 14）上跑过 P9 批 1 基础项与批 2 可闻性验收。
+
+也可以自己构建：
 
 ```bash
 ./gradlew :app:assembleDebug

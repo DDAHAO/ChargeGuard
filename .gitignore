@@ -16,6 +16,8 @@ captures/
 *.jks
 *.keystore
 app/build/outputs/mapping/
+# 仓库自带的分发目录例外（见 dist/SHA256SUMS.txt）
+!dist/*.apk
 
 # 本机备份与本轮真机验收的原始证据
 backup-p9/
