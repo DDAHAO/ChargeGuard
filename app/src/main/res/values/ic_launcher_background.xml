@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用图标背景：强调绿（06 文档 §2 浅色强调色），与前景白色电池/闪电对比充分 -->
+    <color name="ic_launcher_background">#2E7D5B</color>
+</resources>

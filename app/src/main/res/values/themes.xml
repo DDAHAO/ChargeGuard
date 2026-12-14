@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深浅色跟随系统（D-10）：values-night 提供深色父主题 -->
+    <style name="Theme.ChargeGuard" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cg_background</item>
+    </style>
+</resources>

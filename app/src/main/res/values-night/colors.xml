@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 06 文档 §2：深色背景 -->
+    <color name="cg_background">#0E0F10</color>
+</resources>

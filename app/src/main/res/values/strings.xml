@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 文案集中管理（02 文档 §7、06 文档 §5）。新增 key 必须先补进 06 §5 再落库（P6 契约第 4 条）。 -->
+<resources>
+    <string name="app_name">记得充电</string>
+
+    <!-- 首页状态句（06 §5，P6 起接入） -->
+    <string name="state_monitoring">守护中</string>
+    <string name="state_next_reminder">下次提醒 %1$s</string>
+    <string name="state_alerting">提醒中</string>
+    <string name="state_deferred">免打扰至 %1$s</string>
+    <string name="state_soon">即将提醒</string>
+    <string name="state_charging">充电中，已暂停</string>
+    <string name="state_disabled">守护已关闭</string>
+    <string name="state_fault">监测异常</string>
+    <string name="state_reading">正在读取电量</string>
+
+    <!-- 首页无障碍（P6 新增，已补 06 §5） -->
+    <string name="home_level_description">电量 %1$d%%</string>
+    <string name="home_level_unknown">电量未知</string>
+    <string name="home_notif_denied">通知权限未开启</string>
+    <string name="home_exact_denied">精确闹钟未开启</string>
+
+    <string name="notif_channel_name">守护状态</string>
+    <string name="notif_title">记得充电</string>
+    <string name="notif_monitoring">守护中 · %1$d%%</string>
+    <string name="notif_cooldown">%1$d%% · 下次提醒 %2$s</string>
+    <string name="notif_alerting">%1$d%% · 提醒中</string>
+    <string name="notif_deferred">%1$d%% · 免打扰至 %2$s</string>
+    <string name="notif_soon">%1$d%% · 即将提醒</string>
+    <string name="notif_charging">%1$d%% · 充电中</string>
+    <string name="notif_disabled">守护已关闭</string>
+    <string name="notif_fault">%1$d%% · 监测异常</string>
+    <string name="notif_reading">正在读取电量</string>
+    <string name="notif_degraded">提醒可能延迟</string>
+
+    <!-- 设置页（06 文档 §3 S2 / §5） -->
+    <string name="settings_title">设置</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_threshold">电量阈值</string>
+    <string name="settings_intervals">重复提醒</string>
+    <string name="settings_interval_row">≤%1$d%% 每 %2$d 分钟</string>
+    <string name="settings_volume">提醒音量</string>
+    <string name="settings_preview">试听</string>
+    <string name="settings_preview_muted">系统闹钟音量已静音，可能听不到</string>
+    <string name="settings_dnd_blocks_alarm">系统勿扰已屏蔽语音提醒。请在系统勿扰设置中允许闹钟。</string>
+    <string name="settings_dnd_check_alarm">系统勿扰已开启。请确认系统勿扰设置已允许闹钟。</string>
+    <string name="settings_quiet">免打扰</string>
+    <string name="settings_quiet_start">开始</string>
+    <string name="settings_quiet_end">结束</string>
+    <string name="settings_guard">守护</string>
+    <string name="settings_percent">%1$d%%</string>
+    <string name="settings_volume_value">%1$d</string>
+    <string name="settings_threshold_dec">减少阈值</string>
+    <string name="settings_threshold_inc">增加阈值</string>
+    <string name="settings_volume_dec">减少音量</string>
+    <string name="settings_volume_inc">增加音量</string>
+    <string name="settings_permissions">权限</string>
+    <string name="settings_permissions_missing">需设置 %1$d 项</string>
+    <string name="settings_version">版本 %1$s</string>
+
+    <string name="confirm_disable_title">关闭守护？</string>
+    <string name="confirm_disable_body">关闭后不再提醒充电。</string>
+    <string name="confirm_disable_ok">关闭</string>
+    <string name="confirm_cancel">取消</string>
+
+    <!-- 权限页（06 §3 S3 / §5；P7 接真实检测与跳转） -->
+    <string name="perm_intro">以下设置用于保证锁屏后仍能提醒。</string>
+    <string name="perm_ready">已就绪</string>
+    <string name="perm_missing">未开启</string>
+    <string name="perm_manual">需手动开启</string>
+    <string name="perm_action">去设置</string>
+    <string name="perm_done">完成</string>
+    <string name="perm_notification">通知</string>
+    <string name="perm_exact_alarm">精确闹钟</string>
+    <string name="perm_battery">电池优化</string>
+    <string name="perm_autostart">自启动</string>
+    <string name="perm_power">省电策略</string>
+
+    <!-- 权限路径文案（07 §4；跳转全部失败或厂商项无 API 时展示，只写路径） -->
+    <!-- 分隔符统一用 › （U+203A）：比 → 窄，长路径更少断在词中间 -->
+    <string name="perm_path_notification">设置 › 通知与控制中心 › 应用通知 › 记得充电</string>
+    <string name="perm_path_exact_alarm">设置 › 应用 › 特殊应用权限 › 闹钟和提醒 › 记得充电</string>
+    <string name="perm_path_battery">设置 › 应用 › 应用管理 › 记得充电 › 电池 › 不受限制</string>
+    <string name="perm_path_autostart">设置 › 应用 › 应用管理 › 记得充电 › 权限 › 后台自启动</string>
+    <string name="perm_path_power">设置 › 应用 › 应用管理 › 记得充电 › 省电策略 › 无限制</string>
+    <string name="perm_locked_hint">后台锁定：最近任务 › 长按卡片 › 锁定</string>
+
+    <!-- 诊断页（06 §3 S4 / §5；P8 接真实数据） -->
+    <string name="diag_title">诊断</string>
+    <string name="diag_uptime">服务运行时长</string>
+    <string name="diag_recent">最近事件</string>
+    <string name="diag_degrade">降级原因</string>
+    <string name="diag_alarm">闹钟档位</string>
+    <string name="diag_placeholder">—</string>
+    <string name="diag_copy">复制日志</string>
+    <string name="diag_clear">清除日志</string>
+    <string name="diag_service_stopped">服务未运行，需手动打开应用</string>
+    <string name="diag_uptime_hm">%1$d 小时 %2$d 分</string>
+    <string name="diag_uptime_ms">%1$d 分 %2$d 秒</string>
+    <string name="diag_uptime_s">%1$d 秒</string>
+    <string name="diag_degrade_exact_alarm">精确闹钟不可用</string>
+    <string name="diag_degrade_level">电量读取失败</string>
+    <string name="diag_degrade_audio">播报失败</string>
+    <string name="diag_degrade_notification">通知不可用</string>
+    <string name="diag_degrade_oem">厂商限制未解除</string>
+    <string name="diag_alarm_tier">%1$s · 下次 %2$s</string>
+    <string name="diag_alarm_with_boundary">%1$s · 下次 %2$s · 边界 %3$s</string>
+    <string name="diag_copied">已复制</string>
+    <string name="diag_clear_title">清除日志？</string>
+    <string name="diag_clear_body">清除后无法恢复，不影响提醒。</string>
+    <string name="diag_clear_ok">清除</string>
+
+    <!-- 诊断页事件行可读化（06 §3 S4：只归类，不翻译事件码） -->
+    <string name="diag_event_level">电量 %1$d%%</string>
+    <string name="diag_cat_alert">播报</string>
+    <string name="diag_cat_alarm">闹钟</string>
+    <string name="diag_cat_quiet">免打扰</string>
+    <string name="diag_cat_battery">电量</string>
+    <string name="diag_cat_settings">设置</string>
+    <string name="diag_cat_perm">权限</string>
+    <string name="diag_cat_volume">音量</string>
+    <string name="diag_cat_fault">异常</string>
+    <string name="diag_cat_service">服务</string>
+    <string name="diag_cat_tick">巡检</string>
+    <string name="diag_cat_time">时间</string>
+    <string name="diag_cat_other">其他</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 通知小图标（纯白剪影，P2 常驻通知必需）：与应用图标同一套语言——低电量电池 + 播报声波。
+     约束：状态栏小图标由系统单色着色，只能是纯白 + 透明，不能带琥珀色；24dp 下细节必须少而粗。
+     口径：线宽统一 2dp；电池中心 8.8,13；声波圆心同电池中心，内弧 r7.2、外弧 r11，各 ±38°。
+     改动本文件时注意与应用图标（ic_launcher_foreground.xml）保持同一语义，但不要照抄其 108dp 坐标。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- 电池外壳（描边 2dp，内窗透出 = 空电） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M7.0,6.4 h3.6 a1.8,1.8 0 0 1 1.8,1.8 v9.6 a1.8,1.8 0 0 1 -1.8,1.8 h-3.6 a1.8,1.8 0 0 1 -1.8,-1.8 v-9.6 a1.8,1.8 0 0 1 1.8,-1.8 z" />
+
+    <!-- 正极触点 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.0,3.0 h1.6 a1.0,1.0 0 0 1 1.0,1.0 v1.0 a1.0,1.0 0 0 1 -1.0,1.0 h-1.6 a1.0,1.0 0 0 1 -1.0,-1.0 v-1.0 a1.0,1.0 0 0 1 1.0,-1.0 z" />
+
+    <!-- 低电量条：比内窗四周各多 0.3，避免与白色外壳共边产生抗锯齿缝 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M6.4,14.4 h4.8 a0.5,0.5 0 0 1 0.5,0.5 v2.9 a1.1,1.1 0 0 1 -1.1,1.1 h-3.6 a1.1,1.1 0 0 1 -1.1,-1.1 v-2.9 a0.5,0.5 0 0 1 0.5,-0.5 z" />
+
+    <!-- 播报声波 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M14.47,8.57 A7.2,7.2 0 0 1 14.47,17.43" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M17.47,6.23 A11,11 0 0 1 17.47,19.77" />
+</vector>

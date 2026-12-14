@@ -1,0 +1,32 @@
+# Gradle / Android
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.sdk/
+.dumate/
+captures/
+.idea/
+*.iml
+
+# 签名与产物
+*.apk
+*.aab
+*.jks
+*.keystore
+app/build/outputs/mapping/
+
+# 本机备份与本轮真机验收的原始证据
+backup-p9/
+docs/p9-evidence/
+docs/snapshot/
+
+# 内部过程文档（含设备序列号 / 屏幕锁等现场信息，不随仓库发布）
+docs/progress.md
+docs/p9-runbook.md
+docs/p9-handoff.md
+docs/PROJECT_PLAN.md
+docs/*-worklog.md
+docs/p8-log-export-sample.txt
+docs/icon/device-verify-*.png

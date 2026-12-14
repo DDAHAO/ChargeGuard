@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自适应图标：背景 #2E7D5B 纯色 + 前景「会说话的电池」vector + 独立单色（主题图标）层。
+     单色层不再复用前景：前景带琥珀低电量条，单色层必须纯白（见 ic_launcher_monochrome.xml）。
+     自适应图标必须放在 -v26 目录（AAPT2 强制），尽管 minSdk 已是 26；lint 的 ObsoleteSdkInt
+     对此目录为误报，见 app/lint.xml 的定向忽略。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_monochrome" />
+</adaptive-icon>

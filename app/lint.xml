@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lint 定向配置（P10-a）：只关掉确认误报项，其余保持默认（abortOnError=true 不变）。 -->
+<lint>
+    <!-- 自适应图标必须放在 mipmap-anydpi-v26（AAPT2 强制 <adaptive-icon> 带 v26 限定）。
+         minSdk=26 并不代表该资源可脱离 v26，ObsoleteSdkInt 在此为误报，定向忽略。 -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+</lint>
