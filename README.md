@@ -10,14 +10,14 @@
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home-dark-100.png" width="210"><br><sub>首页：电量环 + 一句状态</sub></td>
+    <td align="center"><img src="docs/screenshots/home-light-100.png" width="210"><br><sub>首页：电量环 + 一句状态</sub></td>
     <td align="center"><img src="docs/screenshots/settings-light-100.png" width="210"><br><sub>设置：阈值 / 音量 / 免打扰 / 守护</sub></td>
-    <td align="center"><img src="docs/screenshots/permission-dark-100.png" width="210"><br><sub>权限：三项一键跳转</sub></td>
-    <td align="center"><img src="docs/screenshots/diagnostics-dark-100.png" width="210"><br><sub>诊断：状态机、闹钟、日志</sub></td>
+    <td align="center"><img src="docs/screenshots/permission-light-100.png" width="210"><br><sub>权限：三项一键跳转</sub></td>
+    <td align="center"><img src="docs/screenshots/diagnostics-light-100.png" width="210"><br><sub>诊断：状态机、闹钟、日志</sub></td>
   </tr>
 </table>
 
-> 截图由 Compose 截图测试渲染（1080×2400），不是真机截屏；浅色 / 深色、100% / 200% 字号共 16 张，见 [`docs/screenshots`](docs/screenshots)。
+> 截图由 Compose 截图测试渲染（1080×2400），不是真机截屏；本文只选浅色主题，深色版与 200% 字号版同目录可选，见 [`docs/screenshots`](docs/screenshots)。
 
 ## 它解决什么问题
 
@@ -47,10 +47,10 @@ ChargeGuard 的做法很土但有效：**把「该充电了」当成闹钟处理
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/home-light-100.png" width="200"><br><sub>首页 · 浅色</sub></td>
-    <td align="center"><img src="docs/screenshots/home-dark-200.png" width="200"><br><sub>首页 · 深色 · 200% 字号</sub></td>
-    <td align="center"><img src="docs/screenshots/settings-dark-100.png" width="200"><br><sub>设置 · 深色</sub></td>
-    <td align="center"><img src="docs/screenshots/permission-light-100.png" width="200"><br><sub>权限 · 浅色</sub></td>
+    <td align="center"><img src="docs/screenshots/home-light-200.png" width="200"><br><sub>首页 · 200% 字号</sub></td>
+    <td align="center"><img src="docs/screenshots/settings-light-200.png" width="200"><br><sub>设置 · 200% 字号</sub></td>
+    <td align="center"><img src="docs/screenshots/permission-light-200.png" width="200"><br><sub>权限 · 200% 字号</sub></td>
+    <td align="center"><img src="docs/screenshots/diagnostics-light-200.png" width="200"><br><sub>诊断 · 200% 字号</sub></td>
   </tr>
 </table>
 
