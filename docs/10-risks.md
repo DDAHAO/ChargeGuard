@@ -23,7 +23,7 @@
 | R-17 | targetSdk 升级带来新的后台限制 | 中 | 中 | targetSdk 锁 35 到 v1 结束；升级单独开阶段评估 | P10 |
 | R-18 | 极低电量下播报把电池耗到关机（自相矛盾） | 低 | 中 | 单次 ≤8 秒、档位冷却、不循环；≤2% 仍按 5 分钟档不加速 | P4 观察 |
 | R-19 | 播报跨入免打扰边界（22:00）继续出声 | 中 | 高 | `QUIET_START` 边界闹钟 + 8 秒播报窗口守卫（INV-10），该场景宁可少播一次 | P4 S26 / E19 |
-| R-20 | ROM 使 `canScheduleExactAlarms()` 与真实授权脱钩：该 Android 14 测试机 实测 `appop=deny` 仍返 true、设置开关灰不可点；反向情形（返 true 但执行侧静默降级）会让「已就绪」不可信、延迟提示不出现 | 中 | 中 | 授权只作展示，不当作能力证明：捕获 `SecurityException` 降级并记 `EXACT_ALARM_DENIED`；P10 候选补「实际触发时刻 vs 计划时刻」偏差自检（>2 min 记 `ALARM_LATE` 并在诊断页露出） | P9 D-P9G-01（本机结论：环境限制、不可证伪）；红米/HyperOS 复核开关可点性、appop↔API 同步、`install -r` 后是否保持 |
+| R-20 | ROM 使 `canScheduleExactAlarms()` 与真实授权脱钩：本机（Android 14 AOSP）实测 `appop=deny` 仍返 true、设置开关灰不可点；反向情形（返 true 但执行侧静默降级）会让「已就绪」不可信、延迟提示不出现 | 中 | 中 | 授权只作展示，不当作能力证明：捕获 `SecurityException` 降级并记 `EXACT_ALARM_DENIED`；P10 候选补「实际触发时刻 vs 计划时刻」偏差自检（>2 min 记 `ALARM_LATE` 并在诊断页露出） | P9 D-P9G-01（本机结论：环境限制、不可证伪）；红米/HyperOS 复核开关可点性、appop↔API 同步、`install -r` 后是否保持 |
 
 ## 待实测假设（P9 前必须给出结论）
 

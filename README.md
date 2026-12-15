@@ -113,7 +113,7 @@ T30 / T10 用 `setExactAndAllowWhileIdle`，T5 用 `setAlarmClock`（系统状�
 
 > **签名说明**：这是 `assembleRelease`（R8 + 资源压缩）的产物，但沿用 **debug keystore** 签名，适合自用和尝鲜，不要当正式发行版分发。正式签名（P10-b）会在密钥与密码落定后重新出包并覆盖这个入口。
 >
-> 该包与真机验收用的安装包逐字节一致（SHA-256 相同），已在 测试机（Android 14）上跑过 P9 批 1 基础项与批 2 可闻性验收。
+> 该包与真机验收用的安装包逐字节一致（SHA-256 相同），已在一台 Android 14 真机上跑过 P9 批 1 基础项与批 2 可闻性验收。
 
 也可以自己构建：
 
@@ -180,7 +180,7 @@ app/src/main/java/com/chargeguard/
 | --- | --- |
 | 单元测试 / lint / 无网络检查 | 224 个用例通过、lint 0 error、`RESULT: PASS` |
 | P0–P8 阶段自测 | 全部通过 |
-| 真机（测试机，Android 14 AOSP） | 基础项 9/9、可闻性 8 项通过；精确闹钟相关项因 ROM 特性记 `blocked` |
+| 真机（Android 14 / AOSP） | 基础项 9/9、可闻性 8 项通过；精确闹钟相关项因 ROM 特性记 `blocked` |
 | 红米 Note（MIUI 12–14 / HyperOS） | **未执行**，矩阵待补 |
 | 72 小时浸泡 / 耗电 | **未执行** |
 | 正式签名 + Release 真机 smoke | **未完成**（P10-b） |
